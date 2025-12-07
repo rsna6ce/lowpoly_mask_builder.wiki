@@ -22,22 +22,22 @@
 * lowpoly_mask_builder.exe をダブルクリックして実行するとウィンドウが表示されます<br>右側の方眼紙の方が編集画面です  
 <img alt="lowpoly0022" src="https://github.com/user-attachments/assets/8b8ffef9-0c7c-4487-a7a5-4cecd0abb038" /><br><br>
 
-* (おすすめ設定）3Dプレビューを表示します  
-<img alt="lowpoly0001" src="https://github.com/user-attachments/assets/028ffa7e-cdcf-496a-92ce-933ff481ba28" /><br><br>
+* (おすすめ設定）オプションメニューから`Preview 3D`をクリックします  
+<img  alt="image" src="https://github.com/user-attachments/assets/90d2c242-91e8-46e3-832d-a4db72ebc641" /><br><br>
 
 * 3Dプレビューは独立したウィンドウなので適当な場所に移動できます  
-<img alt="lowpoly0002" src="https://github.com/user-attachments/assets/7497de7f-75ea-45d6-b042-097ac4c4d260" /><br><br>
+<img alt="image" src="https://github.com/user-attachments/assets/ab7ac90c-c840-4674-ad2a-40e6e69a3a4b" /><br><br>
 
 ### 頂点の移動
 * 頂点をクリックすると赤い表示で頂点選択状態になります  
-<img alt="lowpoly0003" src="https://github.com/user-attachments/assets/792430db-f522-4063-aea8-38dd60554534" /><br><br>
+<img  alt="image" src="https://github.com/user-attachments/assets/27b8ba88-6de1-411f-b1d0-247d9fc9af9f" /><br><br>
 
 * 頂点をドラッグすると移動できます  
-<img alt="lowpoly0004" src="https://github.com/user-attachments/assets/ee8f2515-57b6-4428-980b-87375854d6b3" /><br><br>
+<img alt="image" src="https://github.com/user-attachments/assets/af005adc-b196-43d0-9655-b44393c24008" /><br><br>
 
 * 頂点を選択している状態で、右端のスクロールバーを上げ下げすると、頂点の高さを設定できます  
-(Tips:マウスホイールを動しても高さが設定できるので便利）  
-<img alt="lowpoly0005" src="https://github.com/user-attachments/assets/71d289dd-eaa8-4bb8-99ad-ce251e83ce7d" /><br><br>
+(Tips:マウスホイールを動してもスクロールバーを動かして高さが設定できるので便利です）  
+<img  alt="image" src="https://github.com/user-attachments/assets/bbbdfba5-8ab2-494d-b39a-c341c3b96b27" /><br><br>
 
 ### 頂点の削除
 * 削除したい頂点を移動して、別の頂点に完全にぴったり重ねます  
