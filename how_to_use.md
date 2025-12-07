@@ -1,3 +1,6 @@
+
+<img  alt="image" src="https://github.com/user-attachments/assets/02d37f53-ca22-4c2f-96cc-2ee911c9ebc4" />
+
 ## 概要
 ローポリマスクビルダーは、ローポリデザインのお面を作るためのWindowsアプリです。  
 顔の正面からみた右側の平面に、ローポリ（大きめ三角形）を並べます。  
