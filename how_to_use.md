@@ -94,3 +94,23 @@
 * ウィンドウが透けて、下のウィンドウが見えるようになります。下書きをなぞってトレースできます
 <img alt="lowpoly0021" src="https://github.com/user-attachments/assets/c4d362be-9e5a-4874-8c56-5600a70ad5a4" /><br><br>
 
+### 拡大縮小モード
+* エディットメニューから`Scale model`をクリックすると、拡大縮小モードを使用できます  
+<img  alt="image" src="https://github.com/user-attachments/assets/bee02f6c-7319-4ed5-9567-d892eef266ff" /><br><br>
+
+* XYZそれぞれの拡大倍率を設定してOKボタンをクリックします  
+(Tips: 拡大は、原点O（あごの位置）を起点にして拡大します。エリア外にはみ出す頂点は、エリア内に収まるように制限されます)
+<img  alt="image" src="https://github.com/user-attachments/assets/2d3104b1-6f19-4a4e-a2dd-b880b39de0ae" /><br><br>
+
+### 移動モード
+* エディットメニューから`Move model`をクリックすると、移動モードを使用できます  
+<img alt="image" src="https://github.com/user-attachments/assets/6e9f09ef-76ef-4f2a-bcf8-3f08bd0b9b3d" /><br><br>
+
+* XYZそれぞれの移動量を設定してOKボタンをクリックします  
+(Tips: 移動は、すべての頂点を移動します。エリア外にはみ出す頂点は、エリア内に収まるように制限されます)  
+<img  alt="image" src="https://github.com/user-attachments/assets/8d82e706-3693-4c68-a933-c3569ae89990" /><br><br>
+
+### 三角形統合
+* 3D Previewで赤い三角形が混ざることがあります。そんな時はエディットメニューから`Unify triangle`をクリックしてください
+（三角形が裏返ってしまうのは編集アルゴリズムのバグです。Unify triangleで方向をそろえます）
+<img alt="image" src="https://github.com/user-attachments/assets/0bdceef4-21f6-40ca-ac54-25cda4ff7de9" />
