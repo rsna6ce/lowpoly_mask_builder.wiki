@@ -26,6 +26,7 @@
 <img  alt="image" src="https://github.com/user-attachments/assets/90d2c242-91e8-46e3-832d-a4db72ebc641" /><br><br>
 
 * 3Dプレビューは独立したウィンドウなので適当な場所に移動できます  
+（Previewウィンドウのマウス操作は、左ボタンドラッグは回転、右ボタンドラッグで平行移動、マウスホイールで拡大縮小できます）  
 <img alt="image" src="https://github.com/user-attachments/assets/ab7ac90c-c840-4674-ad2a-40e6e69a3a4b" /><br><br>
 
 ### 頂点の移動
