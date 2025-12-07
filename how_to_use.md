@@ -48,7 +48,7 @@
 <img  alt="image" src="https://github.com/user-attachments/assets/6a41e6d0-f9ec-4415-be13-5144e723d3d8" /><br><br>
 
 * 移動した頂点は、重ねた場所にあった別の頂点に吸収されて消えます  
-（Tips:ちょっとでもずれてると吸収されません）　　
+（Tips:ちょっとでもずれてると吸収されません。わけ分からなくなったら**Ctrl＋Zを押して操作をいったん戻して**もう一度操作してください）　　
 <img  alt="lowpoly0007" src="https://github.com/user-attachments/assets/0a2c21e6-2110-43ae-8231-80bc5532905f" /><br><br>
 
 ### 三角形の追加
