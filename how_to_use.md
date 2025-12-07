@@ -54,8 +54,8 @@
 * 辺の中央からドラッグすると、三角形が伸びてきます  
 <img  alt="image" src="https://github.com/user-attachments/assets/5e9cbee8-baf1-44ac-8601-f865186bce63" /><br><br>
 
-* マウスを離すと三角形が配置されます  
-<img alt="image" src="https://github.com/user-attachments/assets/5899bffe-04b3-4649-9c05-8716d8318aae" /><br><br>
+* マウスを離すと、新しい頂点が配置されて三角形が追加されます  
+<img alt="image" src="https://github.com/user-attachments/assets/be909b6d-b017-4f95-9763-7fb9544306b8" /><br><br>
 
 ### 三角形の分割
 * 三角形に囲まれている辺の中央をクリックする
