@@ -75,6 +75,17 @@
 * 上下に分割されます  
 <img  alt="image" src="https://github.com/user-attachments/assets/a9b8110c-88dd-4e61-9c4a-fed80050bf5b" /><br><br>
 
+### 三角形の削除（穴あけ）
+* 削除したい三角形の上にマウスを置いた状態で、`Shift + Delete`キーを押します。確認メッセージは、はいをクリックします  
+<img alt="image" src="https://github.com/user-attachments/assets/e01cb208-05f6-43b5-8673-e3b62a350cde" /><br><br>
+
+* 対象の三角形が削除されて穴があきます  
+（Tips:お面の目の部分の穴あけなどに使用できます）
+<img alt="image" src="https://github.com/user-attachments/assets/7e955541-c512-409b-90ed-ca5206f0eac2" /><br><br>
+
+
+
+
 ### 保存と読み込み
 * ファイルメニューから`Save as`をクリックすると、デザインを保存することができます
 <img  alt="image" src="https://github.com/user-attachments/assets/cd6ee5bf-ec32-4c53-9e2a-bc6d50965fff" /><br><br>
