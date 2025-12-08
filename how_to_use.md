@@ -59,6 +59,7 @@
 <img  alt="image" src="https://github.com/user-attachments/assets/5e9cbee8-baf1-44ac-8601-f865186bce63" /><br><br>
 
 * マウスを離すと、新しい頂点が配置されて三角形が追加されます  
+（Tips:マウスを離す位置を隣の三角形の頂点の上で離すと、三角形が連結されます）  
 <img alt="image" src="https://github.com/user-attachments/assets/be909b6d-b017-4f95-9763-7fb9544306b8" /><br><br>
 
 ### 三角形の分割
