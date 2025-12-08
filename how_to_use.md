@@ -83,7 +83,7 @@
 <img  alt="image" src="https://github.com/user-attachments/assets/3ccf55e7-d3f7-4bb2-a21f-2042d1bd6cde" /><br><br>
 
 ### STLファイルエクスポート
-* ファイルメニューから`Export Volume STL`をクリックすると、板の厚み2mmの3Dプリンター用ファイルを保存することができます
+* ファイルメニューから`Export Volume STL`をクリックすると、板の厚さ2mmの3Dプリンター用ファイルを保存することができます
 <img  alt="image" src="https://github.com/user-attachments/assets/15ed5cca-4891-441a-9a6d-9a1dc9577dbe" /><br><br>
 
 * 3Dモデリングソフトで開いて確認します（画像はWindows 3D builder）  
