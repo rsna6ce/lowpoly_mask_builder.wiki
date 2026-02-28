@@ -109,7 +109,14 @@
 * ウィンドウが透けて、下のウィンドウが見えるようになります。下書きをなぞってトレースできます
 <img alt="lowpoly0021" src="https://github.com/user-attachments/assets/c4d362be-9e5a-4874-8c56-5600a70ad5a4" /><br><br>
 
-### 拡大縮小モード
+
+### 編集画面のズーム (New!!)
+* オプションメニューから`Zoom`をクリックすると、編集画面をズーム・解除することができます。  
+また、ショートカット機能として、Ctrlキーを押しながら、マウスホイールを上にスクロールすると拡大、下にスクロールすると縮小することができます。  
+編集画面の右と下にあるスクロールバーを操作するか、マウスの右ボタンでドラッグすると、画面の表示を移動することができます。  
+<img alt="lowpoly_relase0002" src="https://github.com/user-attachments/assets/7588fba4-009c-4548-be9a-05acffeea62d" /><br><br>
+
+### モデルの拡大縮小モード
 * エディットメニューから`Scale model`をクリックすると、拡大縮小モードを使用できます  
 <img  alt="image" src="https://github.com/user-attachments/assets/bee02f6c-7319-4ed5-9567-d892eef266ff" /><br><br>
 
@@ -117,7 +124,7 @@
 (Tips: 拡大は、原点O（あごの位置）を起点にして拡大します。エリア外にはみ出す頂点は、エリア内に収まるように制限されます)
 <img  alt="image" src="https://github.com/user-attachments/assets/2d3104b1-6f19-4a4e-a2dd-b880b39de0ae" /><br><br>
 
-### 移動モード
+### モデルの移動モード
 * エディットメニューから`Move model`をクリックすると、移動モードを使用できます  
 <img alt="image" src="https://github.com/user-attachments/assets/6e9f09ef-76ef-4f2a-bcf8-3f08bd0b9b3d" /><br><br>
 
