@@ -83,12 +83,17 @@
 （Tips:お面の目の部分の穴あけなどに使用できます）
 <img alt="image" src="https://github.com/user-attachments/assets/7e955541-c512-409b-90ed-ca5206f0eac2" /><br><br>
 
+### エッジの回転（辺の回転）(New!!)
+* 回転したい辺の上にマウスを置いた状態で、`Shift`キーを押しながらクリックするとエッジを回転します  
+<img  alt="image" src="https://github.com/user-attachments/assets/8f9d29ab-ebb0-4820-8249-116b199763fa" /><br><br>
 
-
+* エッジを回転しました。もう一度`Shift`＋クリックすると元に戻ります
+<img  alt="image" src="https://github.com/user-attachments/assets/248d634a-84b2-40fe-9ca1-54846b017c92" /><br><br>
 
 ### 保存と読み込み
 * ファイルメニューから`Save as`をクリックすると、デザインを保存することができます
 <img  alt="image" src="https://github.com/user-attachments/assets/cd6ee5bf-ec32-4c53-9e2a-bc6d50965fff" /><br><br>
+
 
 * ファイルメニューから`Open`をクリックすると、保存してあるデザインを読み込むことができます  
 <img  alt="image" src="https://github.com/user-attachments/assets/3ccf55e7-d3f7-4bb2-a21f-2042d1bd6cde" /><br><br>
@@ -110,7 +115,7 @@
 <img alt="lowpoly0021" src="https://github.com/user-attachments/assets/c4d362be-9e5a-4874-8c56-5600a70ad5a4" /><br><br>
 
 
-### 編集画面のズーム (New!!)
+### 編集画面のズーム 
 * オプションメニューから`Zoom`をクリックすると、編集画面をズーム・解除することができます。  
 また、ショートカット機能として、Ctrlキーを押しながら、マウスホイールを上にスクロールすると拡大、下にスクロールすると縮小することができます。  
 編集画面の右と下にあるスクロールバーを操作するか、マウスの右ボタンでドラッグすると、画面の表示を移動することができます。  
